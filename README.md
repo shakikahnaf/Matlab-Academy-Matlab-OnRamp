@@ -22,7 +22,7 @@ My completed work from the **MATLAB Onramp** course on MathWorks [MATLAB Academy
 | 13. Final Project | Stellar motion · Compare stellar spectra |
 
 ## Running the files
-The `.mlx` files are MATLAB live scripts. Some lessons load course data files (e.g. `datafile.mat`) that are provided inside the MATLAB Academy course and are not included here.
+The `.mlx` files are MATLAB live scripts. GitHub cannot show them, so the `MATLAB code` folder holds the code of each lesson that has code cells as a plain `.m` file. Some lessons load course data files (e.g. `datafile.mat`) that are provided inside the MATLAB Academy course and are not included here.
 
 ## Note
 Course content and task descriptions are © The MathWorks, Inc. The solutions are my own work.
